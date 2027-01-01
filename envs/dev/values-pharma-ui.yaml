@@ -1,6 +1,7 @@
 replicaCount: 1
 fullnameOverride: pharma-ui
 image:
+ fix/pharma-ui-ecr-image
   repository: 562732751974.dkr.ecr.ap-southeast-2.amazonaws.com/pharma-ui
   tag: sha-b136534
   pullPolicy: Always
